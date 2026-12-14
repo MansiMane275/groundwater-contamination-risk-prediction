@@ -146,7 +146,7 @@ groundwater-contamination-risk-prediction/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/your-username/groundwater-contamination-risk-prediction.git
+git clone https://github.com/MansiMane275/groundwater-contamination-risk-prediction.git
 ```
 
 **2. Navigate to the project folder**
